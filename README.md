@@ -1,4 +1,4 @@
-📊 **SuperStore Dashboard** 
+**SuperStore Dashboard** 
 - This dashboard provides insights into sales, profit, and orders using the SuperStore dataset.  
 - It highlights KPIs, yearly sales trends, region & category performance, and state-wise profit.  
 - An interactive way to explore business performance visually.  
